@@ -1,0 +1,22 @@
+# Khong day thong tin xac thuc AWS va khoa bi mat len GitHub
+.aws/
+*credentials*
+*.pem
+*.key
+.env
+.env.*
+
+# Tep tam cua Word/WPS Office va he dieu hanh
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Thu muc build / thu vien
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
